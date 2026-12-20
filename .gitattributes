@@ -1,0 +1,2 @@
+# keep files byte-identical on every system, so MANIFEST.sha256 stays valid
+* -text
