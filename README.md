@@ -102,4 +102,4 @@ Code (`code/`): MIT, see `LICENSE`. Data, configuration and documentation: CC BY
 
 ## Citation
 
-See `CITATION.cff`. Archived on Zenodo; the DOI is shown on the record page.
+See `CITATION.cff`.
