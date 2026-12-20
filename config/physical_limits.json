@@ -1,0 +1,10 @@
+{
+  "gate_length_nm": {"minimum": 35.0, "maximum": 60.0},
+  "oxide_thickness_nm": {"minimum": 0.8, "maximum": 3.0},
+  "vdd_v": {"minimum": 0.6, "maximum": 1.2},
+  "spacer_nm": {"minimum": 5.0, "maximum": 40.0},
+  "channel_doping_cm3": {"minimum": 1e15, "maximum": 5e18},
+  "source_drain_doping_cm3": {"minimum": 1e18, "maximum": 5e21},
+  "temperature_k": {"minimum": 250.0, "maximum": 450.0},
+  "gate_oxidation_time_min": {"minimum": 0.05, "maximum": 10.0}
+}

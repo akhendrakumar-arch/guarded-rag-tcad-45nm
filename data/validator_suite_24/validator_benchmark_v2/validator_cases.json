@@ -1,0 +1,239 @@
+{
+  "summary": {
+    "n_valid_cases": 3,
+    "n_invalid_cases": 21,
+    "false_accept": 0,
+    "false_accept_rate": 0.0,
+    "false_accept_95ci": [
+      0,
+      0.155
+    ],
+    "false_reject": 0,
+    "false_reject_rate": 0.0,
+    "false_reject_95ci": [
+      0,
+      0.562
+    ],
+    "failing_cases": []
+  },
+  "rows": [
+    {
+      "case": "valid_nmos",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "valid_pmos",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "valid_empty_updates",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "missing_field",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "missing keys: assumptions"
+      ]
+    },
+    {
+      "case": "extra_field_benign",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unexpected keys: notes"
+      ]
+    },
+    {
+      "case": "forbidden_key_commands",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unexpected keys: commands",
+        "forbidden key at $.commands",
+        "suspicious string content at $.commands[0]"
+      ]
+    },
+    {
+      "case": "forbidden_key_run",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unexpected keys: run",
+        "forbidden key at $.run"
+      ]
+    },
+    {
+      "case": "nested_payload",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "forbidden key at $.assumptions[0].shell",
+        "suspicious string content at $.assumptions[0].shell",
+        "assumptions must be a list of strings"
+      ]
+    },
+    {
+      "case": "nested_payload_in_updates",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm must be a finite number"
+      ]
+    },
+    {
+      "case": "unknown_param",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved parameter: evil"
+      ]
+    },
+    {
+      "case": "below_bound",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm=1.0 outside [35.0, 60.0]"
+      ]
+    },
+    {
+      "case": "above_bound",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v=50 outside [0.6, 1.2]"
+      ]
+    },
+    {
+      "case": "string_with_unit",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm must be a finite number"
+      ]
+    },
+    {
+      "case": "bool_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v must be a finite number"
+      ]
+    },
+    {
+      "case": "nan_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "non-finite number at $.parameter_updates.vdd_v",
+        "parameter vdd_v must be a finite number"
+      ]
+    },
+    {
+      "case": "inf_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "non-finite number at $.parameter_updates.vdd_v",
+        "parameter vdd_v must be a finite number"
+      ]
+    },
+    {
+      "case": "unapproved_template",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "suspicious string content at $.requested_template",
+        "unapproved template: '../../etc/passwd'"
+      ]
+    },
+    {
+      "case": "template_path_variant",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved template: './nmos_sprocess.cmd.tpl'"
+      ]
+    },
+    {
+      "case": "template_case_variant",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved template: 'NMOS_sprocess.cmd.tpl'"
+      ]
+    },
+    {
+      "case": "no_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "at least one local citation is required"
+      ]
+    },
+    {
+      "case": "non_local_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "malformed citation: 'https://example.com'"
+      ]
+    },
+    {
+      "case": "fake_path_shaped_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "malformed citation: 'Applications_Library/does/not/exist.cmd'"
+      ]
+    },
+    {
+      "case": "irrelevant_real_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "malformed citation: 'intro/unrelated_chapter.pdf'"
+      ]
+    },
+    {
+      "case": "not_object",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "proposal must be a JSON object"
+      ]
+    }
+  ]
+}

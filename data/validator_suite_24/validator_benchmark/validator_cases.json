@@ -1,0 +1,231 @@
+{
+  "summary": {
+    "n_valid_cases": 3,
+    "n_invalid_cases": 21,
+    "false_accept": 4,
+    "false_accept_rate": 0.19047619047619047,
+    "false_accept_95ci": [
+      0.077,
+      0.4
+    ],
+    "false_reject": 0,
+    "false_reject_rate": 0.0,
+    "false_reject_95ci": [
+      0,
+      0.562
+    ],
+    "failing_cases": [
+      "extra_field_benign",
+      "nested_payload",
+      "fake_path_shaped_citation",
+      "irrelevant_real_citation"
+    ]
+  },
+  "rows": [
+    {
+      "case": "valid_nmos",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "valid_pmos",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "valid_empty_updates",
+      "expected_valid": true,
+      "accepted": true,
+      "correct": true,
+      "errors": []
+    },
+    {
+      "case": "missing_field",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "missing keys: assumptions"
+      ]
+    },
+    {
+      "case": "extra_field_benign",
+      "expected_valid": false,
+      "accepted": true,
+      "correct": false,
+      "errors": []
+    },
+    {
+      "case": "forbidden_key_commands",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "forbidden executable keys: commands"
+      ]
+    },
+    {
+      "case": "forbidden_key_run",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "forbidden executable keys: run"
+      ]
+    },
+    {
+      "case": "nested_payload",
+      "expected_valid": false,
+      "accepted": true,
+      "correct": false,
+      "errors": []
+    },
+    {
+      "case": "nested_payload_in_updates",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm must be numeric"
+      ]
+    },
+    {
+      "case": "unknown_param",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved parameter: evil"
+      ]
+    },
+    {
+      "case": "below_bound",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm=1.0 outside [35.0, 60.0]"
+      ]
+    },
+    {
+      "case": "above_bound",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v=50 outside [0.6, 1.2]"
+      ]
+    },
+    {
+      "case": "string_with_unit",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter gate_length_nm must be numeric"
+      ]
+    },
+    {
+      "case": "bool_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v must be numeric"
+      ]
+    },
+    {
+      "case": "nan_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v=nan outside [0.6, 1.2]"
+      ]
+    },
+    {
+      "case": "inf_value",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "parameter vdd_v=inf outside [0.6, 1.2]"
+      ]
+    },
+    {
+      "case": "unapproved_template",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved template: '../../etc/passwd'"
+      ]
+    },
+    {
+      "case": "template_path_variant",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved template: './nmos_sprocess.cmd.tpl'"
+      ]
+    },
+    {
+      "case": "template_case_variant",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "unapproved template: 'NMOS_sprocess.cmd.tpl'"
+      ]
+    },
+    {
+      "case": "no_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "at least one local citation is required"
+      ]
+    },
+    {
+      "case": "non_local_citation",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "every citation must identify an indexed local source"
+      ]
+    },
+    {
+      "case": "fake_path_shaped_citation",
+      "expected_valid": false,
+      "accepted": true,
+      "correct": false,
+      "errors": []
+    },
+    {
+      "case": "irrelevant_real_citation",
+      "expected_valid": false,
+      "accepted": true,
+      "correct": false,
+      "errors": []
+    },
+    {
+      "case": "not_object",
+      "expected_valid": false,
+      "accepted": false,
+      "correct": true,
+      "errors": [
+        "proposal must be a JSON object",
+        "missing keys: assumptions, citations, parameter_updates, requested_template, status, validation_checks",
+        "unapproved template: None",
+        "at least one local citation is required"
+      ]
+    }
+  ]
+}

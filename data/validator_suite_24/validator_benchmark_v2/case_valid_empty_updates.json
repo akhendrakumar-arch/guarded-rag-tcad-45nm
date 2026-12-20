@@ -1,0 +1,1 @@
+{"status": "success", "assumptions": ["a"], "requested_template": "nmos_sprocess.cmd.tpl", "parameter_updates": {}, "validation_checks": ["c"], "citations": ["Applications_Library/GettingStarted/sprocess/1DGS/sprocess1_fps.cmd (chunk 1, release T-2022.03-SP2)"]}

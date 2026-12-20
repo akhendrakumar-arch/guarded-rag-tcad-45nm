@@ -1,0 +1,46 @@
+{
+  "description": "NMOS and PMOS reference targets extracted from the installed local Cadence GPDK045 TT models. Selected TCAD metrics are stored separately in calibration-result files.",
+  "reference": {
+    "pdk": "Cadence GPDK045",
+    "corner": "tt",
+    "device": "g45n1svt and g45p1svt",
+    "model_path": "/home/install/FOUNDRY/analog/45nm/models/spectre/gpdk045.scs",
+    "extraction_scripts": [
+      "ai/extract_gpdk45_reference.py",
+      "ai/extract_gpdk45_pmos_reference.py"
+    ],
+    "status": "PASS",
+    "metrics_paths": {
+      "nmos": "generated/gpdk45_reference/metrics.json",
+      "pmos": "generated/gpdk45_pmos_reference/metrics.json"
+    }
+  },
+  "nominal": {
+    "temperature_k": 300.15,
+    "vdd_v": 1.1,
+    "gate_length_nm": 45.0,
+    "reference_width_um": 1.0
+  },
+  "nmos": {
+    "vth_v": 0.30264142628858526,
+    "ion_a_per_um": 0.000554255854380247,
+    "ioff_a_per_um": 4.5094650236166e-11,
+    "subthreshold_slope_mv_dec": 85.24314431811584,
+    "dibl_mv_v": 69.68983094315932
+  },
+  "pmos": {
+    "vth_v": -0.3721548885449831,
+    "vth_linear_v": -0.42408291161728895,
+    "ion_a_per_um": 0.000307880423043963,
+    "ioff_a_per_um": 2.34061103832062e-11,
+    "subthreshold_slope_mv_dec": null,
+    "dibl_mv_v": 49.455260068862735,
+    "provenance_note": "Reference SS was not extracted by the archived PMOS reference script; DIBL is derived from the archived linear and saturation threshold voltages."
+  },
+  "tolerances": {
+    "vth_relative": 0.15,
+    "ion_relative": 0.30,
+    "ioff_decades": 2.0,
+    "curve_nrmse": 0.25
+  }
+}

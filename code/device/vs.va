@@ -1,0 +1,22 @@
+`include "constants.vams"
+`include "disciplines.vams"
+module vsmos(d,g,s,b);
+ inout d,g,s,b; electrical d,g,s,b;
+ parameter real w=1; parameter real pol=1; // w in um
+ parameter real vt0=0.5, dibl=0.1, n0=1.4, nd=0.1, ci=1.6, vx=0.7, mu=200, be=1.8, th=0, lam=0;
+ parameter real kq=1, cgso=2e-16, cgdo=2e-16, cgbo=3e-17, cj=3e-16;
+ real vds,vgs,vd,dir,pt,n,nt,vt,ff,q,v,vdsat,r,fs,id,qc;
+ analog begin
+  pt=$vt(300.15);
+  vds=pol*V(d,s); dir=(vds>=0)?1:-1; vd=sqrt(vds*vds+1e-12)-1e-6; vgs=(vds>=0)?pol*V(g,s):pol*V(g,d);
+  n=n0+nd*vd; nt=n*pt; vt=vt0-dibl*vd;
+  ff=1/(1+limexp((vgs-(vt-1.75*pt))/(3.5*pt)));
+  q=ci*nt*ln(1+limexp((vgs-(vt-3.5*pt*ff))/nt));
+  v=vx/(1+th*q/ci); vdsat=v*45/mu*(1-ff)+pt*ff; r=vd/vdsat; fs=r/pow(1+pow(r,be),1/be);
+  id=w*q*1e-3*v*fs*(1+lam*vd);
+  I(d,s)<+pol*dir*id+1e-15*V(d,s);
+  qc=w*kq*q*4.5e-16*(1-fs/3);
+  I(g,s)<+ddt(pol*qc*0.5+w*cgso*V(g,s)); I(g,d)<+ddt(pol*qc*0.5+w*cgdo*V(g,d));
+  I(g,b)<+ddt(w*cgbo*V(g,b)); I(d,b)<+ddt(w*cj*V(d,b)); I(s,b)<+ddt(w*cj*V(s,b));
+ end
+endmodule

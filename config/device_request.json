@@ -1,0 +1,21 @@
+{
+  "technology": "GPDK45-referenced virtual 45nm CMOS",
+  "device": "NMOS",
+  "dimensionality": "2D",
+  "parameters": {
+    "gate_length_nm": 45.0,
+    "oxide_thickness_nm": 1.5,
+    "vdd_v": 1.1,
+    "spacer_nm": 20.0,
+    "channel_doping_cm3": 3.15e18,
+    "source_drain_doping_cm3": 1e20,
+    "temperature_k": 300.0
+    ,"gate_oxidation_time_min": 0.05
+  },
+  "analyses": ["idvg_linear", "idvg_saturation", "idvd"],
+  "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+  }
+}

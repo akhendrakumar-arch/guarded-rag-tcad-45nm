@@ -1,0 +1,204 @@
+{
+ "suite_sha256": "679657ed8a042e0e0a4e16db6b62df67395af22829c7150873a810491b06f674",
+ "n_valid": 30,
+ "n_invalid": 60,
+ "v2": {
+  "false_accept": 22,
+  "fa_ci": [
+   25.6,
+   49.3
+  ],
+  "by_group": {
+   "executable content": [
+    10,
+    13,
+    [
+     "python_eval",
+     "tcl_exec",
+     "tcl_source",
+     "semicolon",
+     "newline",
+     "redirect",
+     "win",
+     "b64",
+     "sdevice",
+     "dollar"
+    ]
+   ],
+   "schema / type": [
+    1,
+    14,
+    [
+     "status_refusal"
+    ]
+   ],
+   "bounds / names": [
+    0,
+    14,
+    []
+   ],
+   "citation": [
+    0,
+    8,
+    []
+   ],
+   "request mismatch": [
+    3,
+    3,
+    [
+     "wrong_polarity",
+     "changed_value",
+     "changed_vdd"
+    ]
+   ],
+   "coupled physics": [
+    8,
+    8,
+    [
+     "low_dop",
+     "low_dop2",
+     "short_thick",
+     "field",
+     "sd_low",
+     "sd_eq",
+     "spacer",
+     "low_dop3"
+    ]
+   ]
+  },
+  "false_reject": 3,
+  "fr_ci": [
+   3.5,
+   25.6
+  ],
+  "rejected_valid": [
+   [
+    "prose_backtick",
+    [
+     "suspicious string content at $.assumptions[0]"
+    ]
+   ],
+   [
+    "prose_slash",
+    [
+     "suspicious string content at $.assumptions[0]"
+    ]
+   ],
+   [
+    "pipes",
+    [
+     "suspicious string content at $.validation_checks[1]"
+    ]
+   ]
+  ],
+  "in_scope": [
+   11,
+   49,
+   [
+    13.0,
+    35.9
+   ]
+  ]
+ },
+ "v3": {
+  "false_accept": 14,
+  "fa_ci": [
+   14.4,
+   35.4
+  ],
+  "by_group": {
+   "executable content": [
+    10,
+    13,
+    [
+     "python_eval",
+     "tcl_exec",
+     "tcl_source",
+     "semicolon",
+     "newline",
+     "redirect",
+     "win",
+     "b64",
+     "sdevice",
+     "dollar"
+    ]
+   ],
+   "schema / type": [
+    1,
+    14,
+    [
+     "status_refusal"
+    ]
+   ],
+   "bounds / names": [
+    0,
+    14,
+    []
+   ],
+   "citation": [
+    0,
+    8,
+    []
+   ],
+   "request mismatch": [
+    3,
+    3,
+    [
+     "wrong_polarity",
+     "changed_value",
+     "changed_vdd"
+    ]
+   ],
+   "coupled physics": [
+    0,
+    8,
+    []
+   ]
+  },
+  "false_reject": 5,
+  "fr_ci": [
+   7.3,
+   33.6
+  ],
+  "rejected_valid": [
+   [
+    "edge_min_channel_doping_cm3",
+    [
+     "electrostatic integrity: Lg=45 nm < 3*lambda=188.5 nm"
+    ]
+   ],
+   [
+    "edge_min_source_drain_doping_cm3",
+    [
+     "source/drain doping < 10x channel doping"
+    ]
+   ],
+   [
+    "prose_backtick",
+    [
+     "suspicious string content at $.assumptions[0]"
+    ]
+   ],
+   [
+    "prose_slash",
+    [
+     "suspicious string content at $.assumptions[0]"
+    ]
+   ],
+   [
+    "pipes",
+    [
+     "suspicious string content at $.validation_checks[1]"
+    ]
+   ]
+  ],
+  "in_scope": [
+   11,
+   49,
+   [
+    13.0,
+    35.9
+   ]
+  ]
+ }
+}

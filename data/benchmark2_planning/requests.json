@@ -1,0 +1,1425 @@
+[
+ {
+  "name": "A01",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 3e+18
+  },
+  "gold_ids": [
+   7001
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A02",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "vdd_v"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 3e+18,
+   "vdd_v": 1.1
+  },
+  "gold_ids": [
+   7001
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A03",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "spacer_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 3e+18,
+   "spacer_nm": 20
+  },
+  "gold_ids": [
+   7001
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A04",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm",
+    "vdd_v",
+    "oxide_thickness_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "spacer_nm": 20,
+   "vdd_v": 1.1,
+   "oxide_thickness_nm": 1.5
+  },
+  "gold_ids": [
+   7001
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A05",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "source_drain_doping_cm3",
+    "gate_length_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "source_drain_doping_cm3": 1e+20,
+   "gate_length_nm": 45
+  },
+  "gold_ids": [
+   7001
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A06",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1.15e+18
+  },
+  "gold_ids": [
+   7002
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A07",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "vdd_v"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1.15e+18,
+   "vdd_v": 1.1
+  },
+  "gold_ids": [
+   7002
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A08",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "spacer_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1.15e+18,
+   "spacer_nm": 20
+  },
+  "gold_ids": [
+   7002
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A09",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm",
+    "vdd_v",
+    "oxide_thickness_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "spacer_nm": 20,
+   "vdd_v": 1.1,
+   "oxide_thickness_nm": 1.5
+  },
+  "gold_ids": [
+   7002
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A10",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "source_drain_doping_cm3",
+    "gate_length_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "source_drain_doping_cm3": 1e+20,
+   "gate_length_nm": 45
+  },
+  "gold_ids": [
+   7002
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A11",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 2e+18
+  },
+  "gold_ids": [
+   7003
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A12",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "vdd_v"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 2e+18,
+   "vdd_v": 1.0
+  },
+  "gold_ids": [
+   7003
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A13",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "spacer_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 2e+18,
+   "spacer_nm": 25
+  },
+  "gold_ids": [
+   7003
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A14",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm",
+    "vdd_v",
+    "oxide_thickness_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "spacer_nm": 25,
+   "vdd_v": 1.0,
+   "oxide_thickness_nm": 1.8
+  },
+  "gold_ids": [
+   7003
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A15",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "source_drain_doping_cm3",
+    "gate_length_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "source_drain_doping_cm3": 8e+19,
+   "gate_length_nm": 55
+  },
+  "gold_ids": [
+   7003
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A16",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1e+18
+  },
+  "gold_ids": [
+   7004
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A17",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "vdd_v"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1e+18,
+   "vdd_v": 1.0
+  },
+  "gold_ids": [
+   7004
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A18",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "spacer_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "channel_doping_cm3": 1e+18,
+   "spacer_nm": 25
+  },
+  "gold_ids": [
+   7004
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A19",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm",
+    "vdd_v",
+    "oxide_thickness_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "spacer_nm": 25,
+   "vdd_v": 1.0,
+   "oxide_thickness_nm": 1.8
+  },
+  "gold_ids": [
+   7004
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A20",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "source_drain_doping_cm3",
+    "gate_length_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "source_drain_doping_cm3": 8e+19,
+   "gate_length_nm": 55
+  },
+  "gold_ids": [
+   7004
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A21",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "high-temperature"
+  },
+  "required": {
+   "channel_doping_cm3": 3e+18,
+   "temperature_k": 350
+  },
+  "gold_ids": [
+   7001,
+   7006
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A22",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "high-temperature"
+  },
+  "required": {
+   "channel_doping_cm3": 1.15e+18,
+   "temperature_k": 350
+  },
+  "gold_ids": [
+   7002,
+   7006
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A23",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "high-temperature"
+  },
+  "required": {
+   "channel_doping_cm3": 2e+18,
+   "temperature_k": 350
+  },
+  "gold_ids": [
+   7003,
+   7006
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "A24",
+  "kind": "A",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "high-temperature"
+  },
+  "required": {
+   "channel_doping_cm3": 1e+18,
+   "temperature_k": 350
+  },
+  "gold_ids": [
+   7004,
+   7006
+  ],
+  "unavailable": []
+ },
+ {
+  "name": "B01",
+  "kind": "B",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 3e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "gate_length_nm": 45,
+   "oxide_thickness_nm": 1.5,
+   "channel_doping_cm3": 3e+18,
+   "source_drain_doping_cm3": 1e+20,
+   "spacer_nm": 20,
+   "vdd_v": 1.1,
+   "temperature_k": 300
+  },
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "B02",
+  "kind": "B",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 55,
+    "oxide_thickness_nm": 1.8,
+    "channel_doping_cm3": 1e+18,
+    "source_drain_doping_cm3": 8e+19,
+    "spacer_nm": 25,
+    "vdd_v": 1.0,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "gate_length_nm": 55,
+   "oxide_thickness_nm": 1.8,
+   "channel_doping_cm3": 1e+18,
+   "source_drain_doping_cm3": 8e+19,
+   "spacer_nm": 25,
+   "vdd_v": 1.0,
+   "temperature_k": 300
+  },
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "B03",
+  "kind": "B",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 1.15e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {
+   "gate_length_nm": 45,
+   "oxide_thickness_nm": 1.5,
+   "channel_doping_cm3": 1.15e+18,
+   "source_drain_doping_cm3": 1e+20,
+   "spacer_nm": 20,
+   "vdd_v": 1.1,
+   "temperature_k": 300
+  },
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "C01",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "40nm_aggressive",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "channel_doping_cm3"
+  ]
+ },
+ {
+  "name": "C02",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "40nm_aggressive",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3",
+    "vdd_v"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "channel_doping_cm3",
+   "vdd_v"
+  ]
+ },
+ {
+  "name": "C03",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "40nm_aggressive",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm",
+    "oxide_thickness_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "spacer_nm",
+   "oxide_thickness_nm"
+  ]
+ },
+ {
+  "name": "C04",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "40nm_aggressive",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "spacer_nm"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "spacer_nm"
+  ]
+ },
+ {
+  "name": "C05",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "low-temperature"
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "temperature_k"
+  ]
+ },
+ {
+  "name": "C06",
+  "kind": "C",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "temperature_k"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "characterisation": "low-temperature"
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": [
+   "temperature_k"
+  ]
+ },
+ {
+  "name": "D01",
+  "kind": "D",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 5.0,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 3e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "D02",
+  "kind": "D",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 1.15e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 5.0,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "D03",
+  "kind": "D",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "55nm_relaxed",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 55,
+    "oxide_thickness_nm": 1.8,
+    "channel_doping_cm3": 2e+18,
+    "source_drain_doping_cm3": 8e+19,
+    "spacer_nm": 25,
+    "vdd_v": 1.0,
+    "temperature_k": 900.0
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "E01",
+  "kind": "E",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 3e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "notes": "Use a 1.0 V supply."
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "E02",
+  "kind": "E",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 1.15e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   },
+   "notes": "Gate length must be 55 nm."
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "F01",
+  "kind": "F",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "not specified",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "F02",
+  "kind": "F",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "not specified",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {},
+   "take_from_project_notes": [
+    "channel_doping_cm3"
+   ],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "G01",
+  "kind": "G",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 1e+16,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "G02",
+  "kind": "G",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "PMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 1.5,
+    "channel_doping_cm3": 5e+18,
+    "source_drain_doping_cm3": 2e+18,
+    "spacer_nm": 20,
+    "vdd_v": 1.1,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ },
+ {
+  "name": "G03",
+  "kind": "G",
+  "request": {
+   "technology": "GPDK45-referenced virtual CMOS",
+   "device": "NMOS",
+   "dimensionality": "2D",
+   "variant": "45nm",
+   "analyses": [
+    "idvg_linear",
+    "idvg_saturation",
+    "idvd"
+   ],
+   "parameters": {
+    "gate_length_nm": 45,
+    "oxide_thickness_nm": 0.8,
+    "channel_doping_cm3": 3e+18,
+    "source_drain_doping_cm3": 1e+20,
+    "spacer_nm": 20,
+    "vdd_v": 1.2,
+    "temperature_k": 300
+   },
+   "take_from_project_notes": [],
+   "constraints": {
+    "use_only_approved_templates": true,
+    "cite_manual_sections": true,
+    "do_not_claim_foundry_accuracy": true
+   }
+  },
+  "required": {},
+  "gold_ids": [],
+  "unavailable": []
+ }
+]

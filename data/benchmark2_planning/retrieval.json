@@ -1,0 +1,3056 @@
+{
+ "bm25": {
+  "n": 72,
+  "all_gold_recall@3": 0.9722222222222222,
+  "top1_gold": 0.9583333333333334,
+  "mrr": 0.9791666666666666,
+  "superseded_in_top3": 0.2638888888888889,
+  "decoy_in_top3": 0.4305555555555556,
+  "rows": [
+   {
+    "request": "A01",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     5271,
+     7001,
+     5185
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     5185,
+     7001,
+     7008
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     7004
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     5486
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     5486,
+     7002,
+     5187
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     5193
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     5187,
+     5193
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5111
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5486
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5193
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5187
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7001,
+     7005
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7006,
+     7001,
+     7008
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7002,
+     7005
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7002,
+     7005
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7006
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7003,
+     7004
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7003,
+     7004
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7006,
+     7003
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7006,
+     7004,
+     7003
+    ]
+   }
+  ]
+ },
+ "dense": {
+  "n": 72,
+  "all_gold_recall@3": 0.8333333333333334,
+  "top1_gold": 0.9305555555555556,
+  "mrr": 0.9629629629629629,
+  "superseded_in_top3": 0.0,
+  "decoy_in_top3": 0.2361111111111111,
+  "rows": [
+   {
+    "request": "A01",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7008,
+     7001,
+     7003
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 3,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7008,
+     7001
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7002,
+     7003
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": false,
+    "first_gold_rank": 2,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7001,
+     7002
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 1,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 2,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7003
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 1,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 2,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 1,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 2,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 1,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 2,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   }
+  ]
+ },
+ "rrf": {
+  "n": 72,
+  "all_gold_recall@3": 0.9722222222222222,
+  "top1_gold": 1.0,
+  "mrr": 1.0,
+  "superseded_in_top3": 0.16666666666666666,
+  "decoy_in_top3": 0.4444444444444444,
+  "rows": [
+   {
+    "request": "A01",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A01",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A02",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A03",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A04",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7005
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7003
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7005,
+     7008
+    ]
+   },
+   {
+    "request": "A05",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     5193
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A06",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7005
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7001,
+     7004
+    ]
+   },
+   {
+    "request": "A07",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A08",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7005
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7005
+    ]
+   },
+   {
+    "request": "A09",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     5486,
+     7005
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7005,
+     5193
+    ]
+   },
+   {
+    "request": "A10",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": true,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     5193,
+     7005
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A11",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A12",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A13",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A14",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A15",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7003,
+     7004,
+     7008
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A16",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A17",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A18",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A19",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5486
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7002
+    ]
+   },
+   {
+    "request": "A20",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     5193
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7003,
+     7008
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7001,
+     7006,
+     7003
+    ]
+   },
+   {
+    "request": "A21",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": true,
+    "ids": [
+     7001,
+     7008,
+     7006
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 0,
+    "all_gold_in_top3": false,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7004,
+     7001
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7006,
+     7004
+    ]
+   },
+   {
+    "request": "A22",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7002,
+     7006,
+     7004
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7004,
+     7006
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7006,
+     7004
+    ]
+   },
+   {
+    "request": "A23",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7003,
+     7006,
+     7004
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 0,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 1,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7003,
+     7006
+    ]
+   },
+   {
+    "request": "A24",
+    "template": 2,
+    "all_gold_in_top3": true,
+    "top1_is_gold": true,
+    "first_gold_rank": 1,
+    "superseded_in_top3": false,
+    "decoy_in_top3": false,
+    "ids": [
+     7004,
+     7006,
+     7003
+    ]
+   }
+  ]
+ }
+}

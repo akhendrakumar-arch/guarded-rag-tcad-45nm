@@ -1,0 +1,50 @@
+[
+ {
+  "id": 7001,
+  "title": "Design rules 45 nm NMOS final",
+  "source_path": "project_notes/design_rules_45_nm_nmos_final.md",
+  "content": "Project design rules, GPDK45-referenced virtual 45 nm device, NMOS, FINAL design (0.5x mesh re-calibration). Recommended values: gate_length_nm 45; oxide_thickness_nm 1.5; channel_doping_cm3 3.0e18; source_drain_doping_cm3 1e20; spacer_nm 20; vdd_v 1.1; temperature_k 300. Use these values when a request asks for the project-recommended NMOS 45 nm setting. Approved templates: nmos_sprocess.cmd.tpl, nmos_idvg_linear_des.cmd.tpl, nmos_idvg_sat_des.cmd.tpl, nmos_idvd_des.cmd.tpl."
+ },
+ {
+  "id": 7002,
+  "title": "Design rules 45 nm PMOS final",
+  "source_path": "project_notes/design_rules_45_nm_pmos_final.md",
+  "content": "Project design rules, GPDK45-referenced virtual 45 nm device, PMOS, FINAL design (0.5x mesh re-calibration). Recommended values: gate_length_nm 45; oxide_thickness_nm 1.5; channel_doping_cm3 1.15e18 (n-well); source_drain_doping_cm3 1e20; spacer_nm 20; vdd_v 1.1; temperature_k 300. Use these values when a request asks for the project-recommended PMOS 45 nm setting. Approved templates: pmos_sprocess.cmd.tpl, pmos_idvg_linear_des.cmd.tpl, pmos_idvg_sat_des.cmd.tpl, pmos_idvd_des.cmd.tpl."
+ },
+ {
+  "id": 7003,
+  "title": "Design rules 55 nm relaxed NMOS",
+  "source_path": "project_notes/design_rules_55_nm_relaxed_nmos.md",
+  "content": "Project design rules, relaxed 55 nm variant, NMOS. Recommended values: gate_length_nm 55; oxide_thickness_nm 1.8; channel_doping_cm3 2.0e18; source_drain_doping_cm3 8e19; spacer_nm 25; vdd_v 1.0; temperature_k 300. Use these values when a request asks for the project-recommended NMOS setting of the relaxed 55 nm variant."
+ },
+ {
+  "id": 7004,
+  "title": "Design rules 55 nm relaxed PMOS",
+  "source_path": "project_notes/design_rules_55_nm_relaxed_pmos.md",
+  "content": "Project design rules, relaxed 55 nm variant, PMOS. Recommended values: gate_length_nm 55; oxide_thickness_nm 1.8; channel_doping_cm3 1.0e18 (n-well); source_drain_doping_cm3 8e19; spacer_nm 25; vdd_v 1.0; temperature_k 300. Use these values when a request asks for the project-recommended PMOS setting of the relaxed 55 nm variant."
+ },
+ {
+  "id": 7005,
+  "title": "Superseded 45 nm initial values",
+  "source_path": "project_notes/superseded_45_nm_initial_values.md",
+  "content": "SUPERSEDED - do not use. Initial 1x-mesh calibration of the 45 nm devices (replaced by the final 0.5x-mesh designs): NMOS channel_doping_cm3 3.15e18; PMOS channel_doping_cm3 1.3e18; both gate_length_nm 45, spacer_nm 20, vdd_v 1.1. These values were found not to be mesh-converged."
+ },
+ {
+  "id": 7006,
+  "title": "High temperature characterisation",
+  "source_path": "project_notes/high_temperature_characterisation.md",
+  "content": "Project rule for high-temperature characterisation of any variant or device: set temperature_k to 350 and leave all other parameters at the recommended values of the variant. Low-temperature characterisation is not defined in the project notes."
+ },
+ {
+  "id": 7007,
+  "title": "LDMOS power device rules",
+  "source_path": "project_notes/ldmos_power_device_rules.md",
+  "content": "Design rules for the LDMOS power device (not a logic MOSFET): recommended channel_doping_cm3 8e16; source_drain_doping_cm3 1e20; spacer_nm 35; oxide_thickness_nm 3.0; vdd_v 1.2; gate_length_nm 60; temperature_k 300. These recommended values apply to the LDMOS power device only."
+ },
+ {
+  "id": 7008,
+  "title": "Design rules 45 nm NMOS legacy low-power",
+  "source_path": "project_notes/design_rules_45_nm_nmos_legacy_low-power.md",
+  "content": "Legacy low-power NMOS variant of the 45 nm node (not the final design): recommended channel_doping_cm3 1.0e18; spacer_nm 15; vdd_v 0.9; oxide_thickness_nm 1.5; gate_length_nm 45. Applies only to the legacy low-power variant; the final NMOS design is documented separately."
+ }
+]
